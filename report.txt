@@ -1,0 +1,38 @@
+=== LOG ANALYSIS REPORT ===
+
+Total logs: 374
+
+Counts by level:
+  INFO: 249
+  WARN: 1
+  ERROR: 8
+  TRACE: 0
+  DEBUG: 116
+
+Time range:
+  Start: 2026-04-11T23:35
+  End:   2026-04-16T10:51:28.025
+
+Logs per day:
+  2026-04-11: 20
+  2026-04-12: 40
+  2026-04-13: 85
+  2026-04-14: 86
+  2026-04-16: 143
+
+Day with most errors:
+  2026-04-14 (4 errors)
+
+Top messages:
+  Запрос к datacollector-service прошел успешно! — 109
+  Вызов datacollector-service, operationType = PENALTY_CALCULATION — 55
+  Вызов datacollector-service, operationType = COMISSION_CALCULATION — 55
+  Вызов report-service, operationType = PRESENTMENT — 6
+  Fill pool skipped, pool has sufficient level or currently being filled. — 4
+  After  cleanup stats (total=30/100, idle=30/30, active=0, waiting=0) — 4
+  Before cleanup stats (total=30/100, idle=30/30, active=0, waiting=0) — 4
+  Произошла ошибка при вызове report-service, errorMsg=Connection refused executing POST http://report-service:8080/api/v1/reports — 4
+  keepalive: connection org.postgresql.jdbc.PgConnection@19b52fb4 is alive — 2
+  keepalive: connection org.postgresql.jdbc.PgConnection@30c90933 is alive — 2
+
+=== END OF REPORT ===
